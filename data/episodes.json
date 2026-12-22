@@ -1,0 +1,759 @@
+[
+  {
+    "episode": 265,
+    "plays_7d": null,
+    "publish_date": "2026-12-22",
+    "spotify_url": "https://open.spotify.com/episode/0sLP085q9LSRfUbUpC2mnH",
+    "terrain": [],
+    "title": "How RAW Stole Christmas"
+  },
+  {
+    "episode": 264,
+    "plays_7d": null,
+    "publish_date": "2026-12-21",
+    "spotify_url": "https://open.spotify.com/episode/2SCXGqNIdIwuQTgMsnzm4K",
+    "terrain": [],
+    "title": "Operation Red Nose"
+  },
+  {
+    "episode": 263,
+    "plays_7d": null,
+    "publish_date": "2026-12-20",
+    "spotify_url": "https://open.spotify.com/episode/6Y17aetVYguuJx5RZihCjo",
+    "terrain": [],
+    "title": "The Nightmare After Meta"
+  },
+  {
+    "episode": 262,
+    "plays_7d": null,
+    "publish_date": "2026-12-19",
+    "spotify_url": "https://open.spotify.com/episode/6JczTBjPQECaTfc8KGC5QC",
+    "terrain": [],
+    "title": "The Architecture of Disgust"
+  },
+  {
+    "episode": 261,
+    "plays_7d": null,
+    "publish_date": "2026-12-18",
+    "spotify_url": "https://open.spotify.com/episode/3oBrK8Q2wpqXzgsKqdey3l",
+    "terrain": [],
+    "title": "Nelson Whiting: The Architecture of Behavior"
+  },
+  {
+    "episode": 260,
+    "plays_7d": null,
+    "publish_date": "2026-12-17",
+    "spotify_url": "https://open.spotify.com/episode/0ez9wA6mM88p27gQNAO4vG",
+    "terrain": [],
+    "title": "Last Action Meta"
+  },
+  {
+    "episode": 259,
+    "plays_7d": 3,
+    "publish_date": "2026-12-16",
+    "spotify_url": "https://open.spotify.com/episode/06FF81NfWsrLc89IDqQHJ9",
+    "terrain": [
+      "chaos",
+      "crisis",
+      "survival-mode"
+    ],
+    "title": "Whiteout The Last Gamble Part 1: The Offensive"
+  },
+  {
+    "episode": 258,
+    "plays_7d": 1,
+    "publish_date": "2026-12-15",
+    "spotify_url": "https://open.spotify.com/episode/297Jce9drm2JTguCVNFKhu",
+    "terrain": [
+      "pressure",
+      "endurance",
+      "reckoning"
+    ],
+    "title": "Meta Impossible Part 2: The Last Reckoning"
+  },
+  {
+    "episode": 257,
+    "plays_7d": 2,
+    "publish_date": "2026-12-14",
+    "spotify_url": "https://open.spotify.com/episode/3t5FRQ3hTjjBKVNChWvvkv",
+    "terrain": [
+      "orientation",
+      "dead-reckoning"
+    ],
+    "title": "Meta Impossible Part 1: Dead Reckoning"
+  },
+  {
+    "episode": 256,
+    "plays_7d": 1,
+    "publish_date": "2026-12-13",
+    "spotify_url": "https://open.spotify.com/episode/7z0wR3rZ9gakjJLsDJIR2Q",
+    "terrain": [
+      "chaos",
+      "friction"
+    ],
+    "title": "Die Hard With a Meta"
+  },
+  {
+    "episode": 255,
+    "plays_7d": 2,
+    "publish_date": "2026-12-12",
+    "spotify_url": "https://open.spotify.com/episode/2FEkskP0nFsF28c3UOZckL",
+    "terrain": [
+      "responsibility",
+      "identity"
+    ],
+    "title": "The Meta Incredibles"
+  },
+  {
+    "episode": 254,
+    "plays_7d": 1,
+    "publish_date": "2026-12-11",
+    "spotify_url": "https://open.spotify.com/episode/2NiunLbzNdZ4HhiCYAVLbz",
+    "terrain": [
+      "control",
+      "systems"
+    ],
+    "title": "Starship Meta"
+  },
+  {
+    "episode": 253,
+    "plays_7d": 0,
+    "publish_date": "2026-12-10",
+    "spotify_url": "https://open.spotify.com/episode/0ObjvFMGPcmcyqzGQAqnoz",
+    "terrain": [
+      "control",
+      "dogma",
+      "digital-shadows"
+    ],
+    "title": "Splinter Meta"
+  },
+  {
+    "episode": 252,
+    "plays_7d": 0,
+    "publish_date": "2026-12-09",
+    "spotify_url": "https://open.spotify.com/episode/73iNZn6U8UDLj855oOEm9N",
+    "terrain": [
+      "grief",
+      "loss"
+    ],
+    "title": "The Tragedy of the Metas"
+  },
+  {
+    "episode": 251,
+    "plays_7d": 1,
+    "publish_date": "2026-12-08",
+    "spotify_url": "https://open.spotify.com/episode/27haBC7E9eDs2NZhMtW1xn",
+    "terrain": [
+      "grief",
+      "phantom-mass",
+      "anniversary"
+    ],
+    "title": "December 8, 2025"
+  },
+  {
+    "episode": 250,
+    "plays_7d": 0,
+    "publish_date": "2026-12-07",
+    "spotify_url": "https://open.spotify.com/episode/2jF6RvkpA6cGq4VN5pYj5I",
+    "terrain": [
+      "purpose",
+      "rebuild",
+      "action"
+    ],
+    "title": "They Called Me Fire"
+  },
+  {
+    "episode": 249,
+    "plays_7d": 0,
+    "publish_date": "2026-12-06",
+    "spotify_url": "https://open.spotify.com/episode/2jBp6p2IsiDvyHqQ0fxKpR",
+    "terrain": [
+      "responsibility",
+      "ownership",
+      "friction"
+    ],
+    "title": "I’m The Bottleneck"
+  },
+  {
+    "episode": 248,
+    "plays_7d": 0,
+    "publish_date": "2026-12-05",
+    "spotify_url": "https://open.spotify.com/episode/6XB2zJHi6hCa4eBSaxO8XR",
+    "terrain": [
+      "regret",
+      "friction",
+      "expectations"
+    ],
+    "title": "Expectations & Disappointment"
+  },
+  {
+    "episode": 247,
+    "plays_7d": 2,
+    "publish_date": "2026-12-04",
+    "spotify_url": "https://open.spotify.com/episode/3QuGvzrt8iH1KnqkbCoCL5",
+    "terrain": [
+      "purpose",
+      "action",
+      "rebuild"
+    ],
+    "title": "Participation"
+  },
+  {
+    "episode": 246,
+    "plays_7d": 1,
+    "publish_date": "2026-12-03",
+    "spotify_url": "https://open.spotify.com/episode/5eg4DEVFtKqvVSWv6YfYml",
+    "terrain": [
+      "silence",
+      "isolation",
+      "stillness"
+    ],
+    "title": "The Kitchen & The Quiet"
+  },
+  {
+    "episode": 245,
+    "plays_7d": 2,
+    "publish_date": "2026-12-02",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "responsibility",
+      "leadership"
+    ],
+    "title": "The Opening Manager"
+  },
+  {
+    "episode": 244,
+    "plays_7d": 2,
+    "publish_date": "2026-12-01",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "responsibility",
+      "leadership",
+      "courage"
+    ],
+    "title": "Dean Vagnozzi: Be The Lion"
+  },
+  {
+    "episode": 243,
+    "plays_7d": 0,
+    "publish_date": "2026-11-30",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "systems",
+      "history",
+      "resilience"
+    ],
+    "title": "Black Wall Street"
+  },
+  {
+    "episode": 242,
+    "plays_7d": 2,
+    "publish_date": "2026-11-29",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "isolation",
+      "perception",
+      "truth"
+    ],
+    "title": "The Cassandra Curse"
+  },
+  {
+    "episode": 241,
+    "plays_7d": 0,
+    "publish_date": "2026-11-28",
+    "spotify_url": "https://open.spotify.com/episode/52RuqP7r4H7MkvXRVvz2hJ",
+    "terrain": [
+      "memory",
+      "phantom-mass",
+      "identity"
+    ],
+    "title": "Summer of Ninety-Three"
+  },
+  {
+    "episode": 240,
+    "plays_7d": 6,
+    "publish_date": "2026-11-27",
+    "spotify_url": "https://open.spotify.com/episode/2wzInvRYuBVJ71kTpwZlgM",
+    "terrain": [
+      "chaos",
+      "systems",
+      "consumption"
+    ],
+    "title": "Meta Friday"
+  },
+  {
+    "episode": 239,
+    "plays_7d": 0,
+    "publish_date": "2026-11-26",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "systems",
+      "collective",
+      "identity"
+    ],
+    "title": "Paella Meta (School of Fish) ♋️♾️"
+  },
+  {
+    "episode": 238,
+    "plays_7d": 2,
+    "publish_date": "2026-11-25",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "systems",
+      "identity"
+    ],
+    "title": "Paella Meta"
+  },
+  {
+    "episode": 237,
+    "plays_7d": 2,
+    "publish_date": "2026-11-24",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "pressure",
+      "fatigue",
+      "discipline"
+    ],
+    "title": "Corry Matthews: When Discipline Isn’t The Answer"
+  },
+  {
+    "episode": 236,
+    "plays_7d": 1,
+    "publish_date": "2026-11-23",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "regret",
+      "fear",
+      "hesitation"
+    ],
+    "title": "Fear of Failure"
+  },
+  {
+    "episode": 235,
+    "plays_7d": 0,
+    "publish_date": "2026-11-22",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "silence",
+      "isolation",
+      "transition"
+    ],
+    "title": "The Edge of the Room"
+  },
+  {
+    "episode": 234,
+    "plays_7d": 5,
+    "publish_date": "2026-11-21",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "pressure",
+      "endurance",
+      "the-wall"
+    ],
+    "title": "The Ability to Endure"
+  },
+  {
+    "episode": 233,
+    "plays_7d": 2,
+    "publish_date": "2026-11-20",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "chaos",
+      "conflict"
+    ],
+    "title": "Super Smash Metas"
+  },
+  {
+    "episode": 232,
+    "plays_7d": 0,
+    "publish_date": "2026-11-19",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "identity",
+      "myth"
+    ],
+    "title": "The Legend of Meta"
+  },
+  {
+    "episode": 231,
+    "plays_7d": 2,
+    "publish_date": "2026-11-18",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "memory",
+      "time",
+      "reflection"
+    ],
+    "title": "Back To The Meta VI"
+  },
+  {
+    "episode": 230,
+    "plays_7d": 4,
+    "publish_date": "2026-11-17",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "control",
+      "dogma",
+      "systems"
+    ],
+    "title": "The Architecture of Dogma"
+  },
+  {
+    "episode": 229,
+    "plays_7d": 5,
+    "publish_date": "2026-11-16",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "identity",
+      "control",
+      "agency"
+    ],
+    "title": "Control vs Inherit"
+  },
+  {
+    "episode": 228,
+    "plays_7d": 2,
+    "publish_date": "2026-11-15",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "pressure",
+      "fatigue",
+      "action"
+    ],
+    "title": "Afterburners"
+  },
+  {
+    "episode": 227,
+    "plays_7d": 0,
+    "publish_date": "2026-11-14",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "grief",
+      "silence",
+      "phantom-mass"
+    ],
+    "title": "The Monster In The Empty House"
+  },
+  {
+    "episode": 226,
+    "plays_7d": 1,
+    "publish_date": "2026-11-13",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "pressure",
+      "fatigue",
+      "vulnerability"
+    ],
+    "title": "The Armor Doesn’t Stop The Bleeding"
+  },
+  {
+    "episode": 225,
+    "plays_7d": 2,
+    "publish_date": "2026-11-12",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "control",
+      "dogma",
+      "systems"
+    ],
+    "title": "The Social Contract"
+  },
+  {
+    "episode": 224,
+    "plays_7d": 1,
+    "publish_date": "2026-11-11",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "crisis",
+      "survival-mode",
+      "endurance"
+    ],
+    "title": "The Abyss Protocol"
+  },
+  {
+    "episode": 223,
+    "plays_7d": 2,
+    "publish_date": "2026-11-10",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "grief",
+      "loss",
+      "phantom-mass"
+    ],
+    "title": "Ghost Of The Past Part III"
+  },
+  {
+    "episode": 222,
+    "plays_7d": 7,
+    "publish_date": "2026-11-09",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "survival-mode",
+      "perspective",
+      "resilience"
+    ],
+    "title": "The Planes That Made It Home"
+  },
+  {
+    "episode": 221,
+    "plays_7d": 5,
+    "publish_date": "2026-11-08",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "control",
+      "deception",
+      "truth"
+    ],
+    "title": "The Perfect Crime"
+  },
+  {
+    "episode": 220,
+    "plays_7d": 0,
+    "publish_date": "2026-11-07",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "identity",
+      "ambiguity"
+    ],
+    "title": "Eight Grays"
+  },
+  {
+    "episode": 219,
+    "plays_7d": 3,
+    "publish_date": "2026-11-06",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "control",
+      "identity",
+      "temptation"
+    ],
+    "title": "Sin Meta"
+  },
+  {
+    "episode": 218,
+    "plays_7d": 2,
+    "publish_date": "2026-11-05",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "starting-over",
+      "ground-zero",
+      "preparation"
+    ],
+    "title": "Pre Training"
+  },
+  {
+    "episode": 217,
+    "plays_7d": 0,
+    "publish_date": "2026-11-04",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "chaos",
+      "conflict",
+      "crisis"
+    ],
+    "title": "The Strike"
+  },
+  {
+    "episode": 216,
+    "plays_7d": 2,
+    "publish_date": "2026-11-03",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "crisis",
+      "control",
+      "pressure"
+    ],
+    "title": "Hostages"
+  },
+  {
+    "episode": 215,
+    "plays_7d": 6,
+    "publish_date": "2026-11-02",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "orientation",
+      "isolation",
+      "reflection"
+    ],
+    "title": "The Diary Inside The Maze"
+  },
+  {
+    "episode": 214,
+    "plays_7d": 0,
+    "publish_date": "2026-11-01",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "systems",
+      "transition"
+    ],
+    "title": "Radiant Mobile"
+  },
+  {
+    "episode": 213,
+    "plays_7d": 2,
+    "publish_date": "2026-10-31",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "fear",
+      "chaos",
+      "identity"
+    ],
+    "title": "The Nightmare Before Meta"
+  },
+  {
+    "episode": 212,
+    "plays_7d": 0,
+    "publish_date": "2026-10-30",
+    "spotify_url": "TO_BE_SEATED",
+    "terrain": [
+      "isolation",
+      "pressure",
+      "madness"
+    ],
+    "title": "The Shining Meta"
+  },
+  {
+    "episode": 211,
+    "plays_7d": 2,
+    "publish_date": "2026-10-29",
+    "spotify_url": "https://open.spotify.com/episode/5NBz21RBfFvg6I5vAKtnXC",
+    "terrain": [
+      "grief",
+      "crisis",
+      "fear"
+    ],
+    "title": "The Exorcism of Rose Meta"
+  },
+  {
+    "episode": 210,
+    "plays_7d": 0,
+    "publish_date": "2026-10-28",
+    "spotify_url": "https://open.spotify.com/episode/6dkEJPnvKI0hv6irrECBPF",
+    "terrain": [
+      "perception",
+      "fear",
+      "digital-shadows"
+    ],
+    "title": "Ouija Meta"
+  },
+  {
+    "episode": 209,
+    "plays_7d": 2,
+    "publish_date": "2026-10-27",
+    "spotify_url": "https://open.spotify.com/episode/271ZPLvBLyu2HJgz2pNIH3",
+    "terrain": [
+      "mirror",
+      "identity",
+      "fear"
+    ],
+    "title": "Bloody Meta"
+  },
+  {
+    "episode": 208,
+    "plays_7d": 2,
+    "publish_date": "2026-10-26",
+    "spotify_url": "https://open.spotify.com/episode/7GWszNVRyy0jkWe0eSvNnn",
+    "terrain": [
+      "regret",
+      "guilt",
+      "truth"
+    ],
+    "title": "Tell Tale Meta"
+  },
+  {
+    "episode": 207,
+    "plays_7d": 0,
+    "publish_date": "2026-10-25",
+    "spotify_url": "https://open.spotify.com/episode/2Zur4uvoA9lxdKwlf8HJwM",
+    "terrain": [
+      "crisis",
+      "choice",
+      "survival-mode"
+    ],
+    "title": "Saw Meta"
+  },
+  {
+    "episode": 206,
+    "plays_7d": 0,
+    "publish_date": "2026-10-24",
+    "spotify_url": "https://open.spotify.com/episode/3w9bhDQIFEyB2Xo5f2mBCF",
+    "terrain": [
+      "chaos",
+      "noise",
+      "identity"
+    ],
+    "title": "House of a 1000 Metas"
+  },
+  {
+    "episode": 205,
+    "plays_7d": 7,
+    "publish_date": "2026-10-23",
+    "spotify_url": "https://open.spotify.com/episode/59XrZFBkGnIM9g9Pchla6O",
+    "terrain": [
+      "perception",
+      "obsession",
+      "pattern-seeking"
+    ],
+    "title": "The Number 23 Meta"
+  },
+  {
+    "episode": 204,
+    "plays_7d": 0,
+    "publish_date": "2026-10-22",
+    "spotify_url": "https://open.spotify.com/episode/41K8C7ULzkteZCAT7OC5rN",
+    "terrain": [
+      "deception",
+      "control",
+      "shadow"
+    ],
+    "title": "Meta Bundy"
+  },
+  {
+    "episode": 203,
+    "plays_7d": 0,
+    "publish_date": "2026-10-21",
+    "spotify_url": "https://open.spotify.com/episode/0Z2aNdKyEW5AATxcSzCEYE",
+    "terrain": [
+      "fear",
+      "perception",
+      "digital-shadows"
+    ],
+    "title": "Paranormal Meta"
+  },
+  {
+    "episode": 202,
+    "plays_7d": 2,
+    "publish_date": "2026-10-20",
+    "spotify_url": "https://open.spotify.com/episode/7LKwxqJpLLxuepQ6uA8gD4",
+    "terrain": [
+      "identity",
+      "mirror",
+      "accountability"
+    ],
+    "title": "The Man In The Mirror"
+  },
+  {
+    "episode": 201,
+    "plays_7d": 2,
+    "publish_date": "2026-10-19",
+    "spotify_url": "https://open.spotify.com/episode/0kNZ18zRB3TCshGlvvK5K2",
+    "terrain": [
+      "systems",
+      "cognition",
+      "identity"
+    ],
+    "title": "The Human Computer"
+  },
+  {
+    "episode": 200,
+    "plays_7d": 2,
+    "publish_date": "2026-10-18",
+    "spotify_url": "https://open.spotify.com/episode/7fKwLSmpziScM4VX7siq7b",
+    "terrain": [
+      "control",
+      "systems",
+      "purpose"
+    ],
+    "title": "The Architect"
+  }
+]
